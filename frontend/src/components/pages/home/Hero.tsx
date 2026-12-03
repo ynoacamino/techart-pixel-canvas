@@ -1,12 +1,10 @@
 'use client';
 
-import { useAuth } from '@/components/contexts/AuthProvider';
 import { Blocks } from '@/components/ui/blocks';
 import { useMediaQuery } from 'react-responsive';
 
 export default function Hero() {
   const isMobile = useMediaQuery({ query: '(max-width: 768px)' });
-  const { user, isLoading } = useAuth();
   return (
     <div className="grow basis-lg flex flex-col gap-y-10 items-center justify-center relative">
       <h1 className="text-5xl lg:text-6xl font-bold text-center uppercase">
